@@ -1,15 +1,14 @@
-<h1 align="center">👋 Hi, I'm Darshan Patel</h1>
-<h3 align="center">Frontend Developer | React.js | WordPress | Tailwind CSS</h3>
+# Hi, I'm Darshan Patel
 
-I’m a frontend developer with 4+ years of experience building fast, scalable, and modern web applications. I specialize in:
+**WordPress Developer / CMS Developer** based in Surat, Gujarat, India.
 
-- ⚛️ React.js, JavaScript (ES6+), HTML5, CSS3
-- 🎨 Tailwind CSS, Framer Motion
-- 🧩 WordPress Theme/Plugin Dev, ACF, CPT, REST API
-- 🚀 SEO, Speed Optimization
+I build fast, SEO-friendly, responsive websites with custom WordPress themes, plugins, WooCommerce and headless WordPress using React. 5+ years of experience and 250+ projects delivered across agency and product teams.
 
-🔗 **Portfolio:** [darshboard.com](https://darshboard.com)  
-📫 **Contact:** pateldarshan8311@gmail.com  
-📍 Based in Surat, India
+## What I work with
+- **WordPress & CMS:** Custom themes, plugin development, WooCommerce, Elementor, Kadence, Gutenberg, WP Bakery, Divi
+- **Front end:** HTML5, CSS3, JavaScript, jQuery, React, Tailwind CSS, Bootstrap, GSAP
+- **Back end & tools:** PHP, REST API, GraphQL, Git, Figma
 
-Let’s connect and build something awesome together!
+## Links
+- Portfolio: https://itsdarshanpatel.com
+- LinkedIn: https://www.linkedin.com/in/itsdarshanpatel/
