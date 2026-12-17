@@ -43,11 +43,27 @@
 
 See all case studies on my [portfolio](https://itsdarshanpatel.com/portfolio/).
 
+## Free tools I built
+
+Open source (MIT / GPL), free to use.
+
+| Tool | What it does |
+| --- | --- |
+| [WP Security Hardening Scanner](https://github.com/itsdarshanpatel/wp-security-hardening-scanner) | Read-only WordPress plugin: 24 security checks with a score and fixes |
+| [WP Site Speed Doctor](https://github.com/itsdarshanpatel/wp-site-speed-doctor) | Read-only WordPress plugin: server, database, content and front end speed checks |
+| [WooCommerce Checkout Auditor](https://github.com/itsdarshanpatel/woocommerce-checkout-auditor) | Read-only plugin that finds what loses sales at checkout |
+| [Redirect Mapper](https://itsdarshanpatel.github.io/redirect-mapper/) | Match old and new URLs and export 301 rules (.htaccess, Nginx, Netlify) |
+| [Core Web Vitals Fixer](https://itsdarshanpatel.github.io/core-web-vitals-fixer/) | PageSpeed results turned into WordPress-specific fixes |
+| [Performance Audit Checklist](https://itsdarshanpatel.github.io/wp-performance-audit/) | Weighted WordPress performance checklist with a score |
+| [Project Estimator](https://itsdarshanpatel.github.io/wp-project-estimator/) | Effort and cost range for a WordPress project |
+| [Figma to WP Landing Template](https://itsdarshanpatel.github.io/figma-to-wp-landing/) | Static starting point for turning a Figma design into a theme |
+
 ## Latest articles
 
 - [How I built my portfolio website with AI](https://itsdarshanpatel.com/how-i-built-my-portfolio-website-with-ai/)
 - [An AI workflow for WordPress developers](https://itsdarshanpatel.com/ai-workflow-for-wordpress-developers/)
 - [AI automation ideas for WordPress websites](https://itsdarshanpatel.com/ai-automation-ideas-for-wordpress-websites/)
+- [Five more free WordPress tools](https://itsdarshanpatel.com/five-more-free-wordpress-tools-security-speed-checkout-redirects-vitals/)
 - [Speed up a WordPress site to 90+ PageSpeed](https://itsdarshanpatel.com/speed-up-wordpress-site-90-plus-pagespeed/)
 
 More on the [blog](https://itsdarshanpatel.com/blog/).
