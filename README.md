@@ -43,20 +43,20 @@
 
 See all case studies on my [portfolio](https://itsdarshanpatel.com/portfolio/).
 
-## Free tools I built
+## Free tools by Patel Labs
 
 Open source (MIT / GPL), free to use.
 
 | Tool | What it does |
 | --- | --- |
-| [WP Security Hardening Scanner](https://github.com/itsdarshanpatel/wp-security-hardening-scanner) | Read-only WordPress plugin: 24 security checks with a score and fixes |
-| [WP Site Speed Doctor](https://github.com/itsdarshanpatel/wp-site-speed-doctor) | Read-only WordPress plugin: server, database, content and front end speed checks |
-| [WooCommerce Checkout Auditor](https://github.com/itsdarshanpatel/woocommerce-checkout-auditor) | Read-only plugin that finds what loses sales at checkout |
-| [Redirect Mapper](https://itsdarshanpatel.github.io/redirect-mapper/) | Match old and new URLs and export 301 rules (.htaccess, Nginx, Netlify) |
-| [Core Web Vitals Fixer](https://itsdarshanpatel.github.io/core-web-vitals-fixer/) | PageSpeed results turned into WordPress-specific fixes |
-| [Performance Audit Checklist](https://itsdarshanpatel.github.io/wp-performance-audit/) | Weighted WordPress performance checklist with a score |
-| [Project Estimator](https://itsdarshanpatel.github.io/wp-project-estimator/) | Effort and cost range for a WordPress project |
-| [Figma to WP Landing Template](https://itsdarshanpatel.github.io/figma-to-wp-landing/) | Static starting point for turning a Figma design into a theme |
+| [Patel Labs Security Scanner](https://github.com/itsdarshanpatel/patel-labs-security-scanner) | Read-only WordPress plugin: 24 security checks with a score and fixes |
+| [Patel Labs Speed Doctor](https://github.com/itsdarshanpatel/patel-labs-speed-doctor) | Read-only WordPress plugin: server, database, content and front end speed checks |
+| [Patel Labs Checkout Auditor for WooCommerce](https://github.com/itsdarshanpatel/patel-labs-checkout-auditor-for-woocommerce) | Read-only plugin that finds what loses sales at checkout |
+| [Patel Labs Redirect Mapper](https://itsdarshanpatel.github.io/redirect-mapper/) | Match old and new URLs and export 301 rules (.htaccess, Nginx, Netlify) |
+| [Patel Labs Core Web Vitals Fixer](https://itsdarshanpatel.github.io/core-web-vitals-fixer/) | PageSpeed results turned into WordPress-specific fixes |
+| [Patel Labs Performance Audit Checklist](https://itsdarshanpatel.github.io/wp-performance-audit/) | Weighted WordPress performance checklist with a score |
+| [Patel Labs Project Estimator](https://itsdarshanpatel.github.io/wp-project-estimator/) | Effort and cost range for a WordPress project |
+| [Patel Labs Figma to WordPress Landing Template](https://itsdarshanpatel.github.io/figma-to-wp-landing/) | Static starting point for turning a Figma design into a theme |
 
 ## Latest articles
 
